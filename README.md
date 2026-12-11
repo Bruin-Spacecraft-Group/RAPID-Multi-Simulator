@@ -1,1 +1,3 @@
-# RAPID-0-Orbit-Simulator
+# RAPID-Comms-Simulation
+
+Comms simulation workflow using MATLAB Simulink.
